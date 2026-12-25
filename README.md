@@ -12,4 +12,4 @@ This repository is the source for the GitHub Pages user site at `https://juliant
 
 ## License
 
-No license has been selected yet. Until one is added, the code is publicly viewable but is not licensed for reuse.
+This project is licensed under the MIT License; see [LICENSE](./LICENSE).
