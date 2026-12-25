@@ -1,0 +1,19 @@
+{
+  "name": "Open Solfeo Studio",
+  "short_name": "Open Solfeo Studio",
+  "description": "Entrenamiento auditivo, lectura a primera vista, escalas, arpegios, ritmos y espectrograma vocal en tiempo real.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090b10",
+  "theme_color": "#090b10",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
